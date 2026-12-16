@@ -68,114 +68,137 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "company_number": "string",
-  "name": "string",
-  "url": "https://example.com/...",
-  "status": "string",
-  "status_detail": "string",
-  "company_type": "string",
-  "registered_office_address": "string",
-  "creation_label": "string",
-  "incorporated_on": "string",
-  "dissolved_on": "string",
+  "company_number": "00445790",
+  "name": "TESCO PLC",
+  "url": "https://find-and-update.company-information.service.gov.uk/company/00445790",
+  "status": "Active",
+  "status_detail": null,
+  "company_type": "Public limited Company",
+  "registered_office_address": "Tesco House, Shire Park, Kestrel Way, Welwyn Garden City, United Kingdom, AL7 1GA",
+  "creation_label": "Incorporated on",
+  "incorporated_on": "27 November 1947",
+  "dissolved_on": null,
   "accounts": {
-    "next_made_up_to": "string",
-    "next_due_by": "string",
-    "last_made_up_to": "string",
+    "next_made_up_to": "26 February 2027",
+    "next_due_by": "26 August 2027",
+    "last_made_up_to": "28 February 2026",
     "overdue": false,
-    "text": "string"
+    "text": "Accounts Next accounts made up to 26 February 2027 due by 26 August 2027 Last accounts made up to 28 February 2026"
   },
   "confirmation_statement": {
-    "next_statement_date": "2026-01-01T12:00:00Z",
-    "next_due_by": "string",
-    "last_statement_date": "2026-01-01T12:00:00Z",
+    "next_statement_date": "18 June 2027",
+    "next_due_by": "2 July 2027",
+    "last_statement_date": "18 June 2026",
     "overdue": false,
-    "text": "string"
+    "text": "Confirmation statement Next statement date 18 June 2027 due by 2 July 2027 Last statement dated 18 June 2026"
   },
   "sic_codes": [
     {
-      "code": "string",
-      "description": "string"
+      "code": "47110",
+      "description": "Retail sale in non-specialised stores with food, beverages or tobacco predominating"
     }
   ],
   "previous_names": [
     {
-      "name": "string",
-      "period": "string",
-      "from": "string",
-      "to": "string"
+      "name": "TESCO STORES (HOLDINGS) PUBLIC LIMITED COMPANY",
+      "period": "14 Dec 1981 - 25 Aug 1983",
+      "from": "14 Dec 1981",
+      "to": "25 Aug 1983"
+    },
+    {
+      "name": "TESCO STORES (HOLDINGS) LIMITED",
+      "period": "27 Nov 1947 - 14 Dec 1981",
+      "from": "27 Nov 1947",
+      "to": "14 Dec 1981"
     }
   ],
-  "notices": [
-    "string"
-  ],
-  "fields": {},
+  "notices": [],
+  "fields": {
+    "Registered office address": "Tesco House, Shire Park, Kestrel Way, Welwyn Garden City, United Kingdom, AL7 1GA",
+    "Company status": "Active",
+    "Company type": "Public limited Company",
+    "Incorporated on": "27 November 1947"
+  },
   "officers": {
-    "summary": "string",
-    "total_active": 0,
-    "total_inactive": 0,
+    "summary": "75 officers / 63 resignations",
+    "total_active": 75,
+    "total_inactive": 63,
     "items": [
       {
-        "name": "string",
-        "url": "https://example.com/...",
-        "status": "string",
-        "role": "string",
-        "address": "string",
-        "appointed_on": "string",
-        "resigned_on": "string",
-        "notified_on": "string",
-        "ceased_on": "string",
-        "date_of_birth": "string",
-        "nationality": "string",
-        "country_of_residence": "string",
-        "occupation": "string",
-        "natures_of_control": [
-          "string"
-        ],
-        "fields": {}
+        "name": "BECKER, Wendy Mira",
+        "url": "https://find-and-update.company-information.service.gov.uk/officers/RAeJeBL4UWpXdvRWY8_J0yfnY98/appointments",
+        "status": "Active",
+        "role": "Director",
+        "address": "Tesco House, Shire Park, Kestrel Way, Welwyn Garden City, United Kingdom, AL7 1GA",
+        "appointed_on": "1 November 2026",
+        "resigned_on": null,
+        "notified_on": null,
+        "ceased_on": null,
+        "date_of_birth": "November 1965",
+        "nationality": "British",
+        "country_of_residence": "United Kingdom",
+        "occupation": null,
+        "fields": {
+          "Correspondence address": "Tesco House, Shire Park, Kestrel Way, Welwyn Garden City, United Kingdom, AL7 1GA",
+          "Role": "Director",
+          "Date of birth": "November 1965",
+          "Appointed on": "1 November 2026",
+          "Nationality": "British",
+          "Place of residence": "United Kingdom",
+          "Identity verification status": "Verification requirements complete"
+        }
+      },
+      {
+        "name": "AGER, Rowley Stuart",
+        "url": "https://find-and-update.company-information.service.gov.uk/officers/j-dcXUaiZA5jFA343l9fwukxVfs/appointments",
+        "status": "Resigned",
+        "role": "Director",
+        "address": "Tesco House, Delamare Road, Cheshunt, Hertfordshire, EN8 9SL",
+        "appointed_on": "5 October 1992",
+        "resigned_on": "27 February 2004",
+        "notified_on": null,
+        "ceased_on": null,
+        "date_of_birth": "July 1945",
+        "nationality": "British",
+        "country_of_residence": "United Kingdom",
+        "occupation": null,
+        "fields": {
+          "Correspondence address": "Tesco House, Delamare Road, Cheshunt, Hertfordshire, EN8 9SL",
+          "Role": "Director",
+          "Date of birth": "July 1945",
+          "Appointed on": "5 October 1992",
+          "Resigned on": "27 February 2004",
+          "Nationality": "British",
+          "Place of residence": "United Kingdom"
+        }
       }
     ]
   },
   "persons_with_significant_control": {
-    "summary": "string",
-    "total_active": 0,
-    "total_inactive": 0,
-    "items": [
-      {
-        "name": "string",
-        "url": "https://example.com/...",
-        "status": "string",
-        "role": "string",
-        "address": "string",
-        "appointed_on": "string",
-        "resigned_on": "string",
-        "notified_on": "string",
-        "ceased_on": "string",
-        "date_of_birth": "string",
-        "nationality": "string",
-        "country_of_residence": "string",
-        "occupation": "string",
-        "natures_of_control": [
-          "string"
-        ],
-        "fields": {}
-      }
-    ]
+    "summary": null,
+    "total_active": null,
+    "total_inactive": null,
+    "items": []
   },
   "filing_history": {
     "items": [
       {
-        "date": "2026-01-01T12:00:00Z",
-        "type": "string",
-        "description": "string",
-        "document_url": "https://example.com/...",
-        "pages": 0
+        "date": "24 Nov 2026",
+        "type": "SH06",
+        "description": "Cancellation of shares. Statement of capital on 23 November 2026 GBP 394,736,734.71",
+        "document_url": "https://find-and-update.company-information.service.gov.uk/company/00445790/filing-history/MzU1NzY4MTAxM2FkaXF6a2N4/document?format=pdf&download=0",
+        "pages": 4
+      },
+      {
+        "date": "24 Nov 2026",
+        "type": "SH06",
+        "description": "Cancellation of shares. Statement of capital on 2 November 2026 GBP 394,736,839.91",
+        "document_url": "https://find-and-update.company-information.service.gov.uk/company/00445790/filing-history/MzU1NjU0MTg0NWFkaXF6a2N4/document?format=pdf&download=0",
+        "pages": 4
       }
     ]
   },
-  "sections_unavailable": [
-    "string"
-  ],
+  "sections_unavailable": [],
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -219,24 +242,50 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "total_results": 0,
-  "returned_results": 0,
-  "search_url": "https://example.com/...",
+  "query": "bp",
+  "total_results": 6878,
+  "returned_results": 20,
+  "search_url": "https://find-and-update.company-information.service.gov.uk/search/companies?q=bp",
   "results": [
     {
-      "position": 0,
-      "company_number": "string",
-      "name": "string",
-      "url": "https://example.com/...",
-      "description": "string",
-      "incorporated_on": "string",
-      "dissolved_on": "string",
+      "company_number": "SC725848",
+      "name": "ABERDEEN CITY ENERGY LIMITED",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/SC725848",
+      "description": "SC725848 - Incorporated on 10 March 2022",
+      "incorporated_on": "10 March 2022",
+      "dissolved_on": null,
       "dissolved": false,
-      "address": "string",
+      "address": "C/O Johnston Carmichael Bishop's Court, 29 Albyn Place, Aberdeen, Aberdeenshire, Scotland, AB10 1YL",
       "matching_previous_names": [
-        "string"
-      ]
+        "BP ABERDEEN HYDROGEN ENERGY LIMITED"
+      ],
+      "position": 1
+    },
+    {
+      "company_number": "10041931",
+      "name": "ASHTEAD TECHNOLOGY MIDCO LIMITED",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/10041931",
+      "description": "10041931 - Incorporated on 3 March 2016",
+      "incorporated_on": "3 March 2016",
+      "dissolved_on": null,
+      "dissolved": false,
+      "address": "1 Gateshead Close, Sunderland Road, Sandy, Bedfordshire, England, SG19 1RS",
+      "matching_previous_names": [
+        "BP INV2 PLEDGECO LTD"
+      ],
+      "position": 2
+    },
+    {
+      "company_number": "12098424",
+      "name": "BP ABSTRACT SOFTWARE PROJECTS LTD",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/12098424",
+      "description": "12098424 - Dissolved on 22 September 2026",
+      "incorporated_on": null,
+      "dissolved_on": "22 September 2026",
+      "dissolved": true,
+      "address": "134 Swarcliffe Avenue, Leeds, England, LS14 5NH",
+      "matching_previous_names": [],
+      "position": 4
     }
   ],
   "_metadata": {
