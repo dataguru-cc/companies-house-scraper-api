@@ -1,7 +1,7 @@
 """Companies House scraper API: DataGuru Python SDK example.
 
 Runs DataGuru's Companies House APIs and prints the JSON they return:
-  - Companies House Company Details: $0.0022 per successful request ($2.20 per 1,000)
+  - Companies House Company Details: $0.0012 per successful request ($1.20 per 1,000)
   - Companies House Company Search: $0.0012 per successful request ($1.20 per 1,000)
 
 Setup:

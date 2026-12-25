@@ -8,7 +8,7 @@ Scrape Companies House with a JSON API. This repo has working Python examples fo
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Companies House Company Details](#companies-house-company-details) | Get a UK company's Companies House record, including status, type, registered office, incorporation date, accounts and confirmation statement dates, SIC codes, previous names, officers, persons with significant control and recent filing history. | $0.0022 | [https://dataguru.cc/apis/companieshouse-company-details/](https://dataguru.cc/apis/companieshouse-company-details/) |
+| [Companies House Company Details](#companies-house-company-details) | Get a UK company's Companies House record, including status, type, registered office, incorporation date, accounts and confirmation statement dates, SIC codes, previous names, officers, persons with significant control and recent filing history. | $0.0012 | [https://dataguru.cc/apis/companieshouse-company-details/](https://dataguru.cc/apis/companieshouse-company-details/) |
 | [Companies House Company Search](#companies-house-company-search) | Search the UK Companies House register by company name or number and get matching companies with their company number, incorporation or dissolution date, registered office address and matching previous names. | $0.0012 | [https://dataguru.cc/apis/companieshouse-company-search/](https://dataguru.cc/apis/companieshouse-company-search/) |
 
 ## Quick start
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get a UK company's Companies House record, including status, type, registered office, incorporation date, accounts and confirmation statement dates, SIC codes, previous names, officers, persons with significant control and recent filing history.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/companieshouse/companies/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/companieshouse-company-details/
 - Documentation: https://dataguru.cc/documentation/companieshouse-company-details/
