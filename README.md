@@ -45,7 +45,7 @@ Get a UK company's Companies House record, including status, type, registered of
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/companieshouse/companies/details`
 - Price: $0.0012 per successful request ($1.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/companieshouse-company-details/
 - Documentation: https://dataguru.cc/documentation/companieshouse-company-details/
 
@@ -218,7 +218,7 @@ Search the UK Companies House register by company name or number and get matchin
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/companieshouse/companies/search`
 - Price: $0.0012 per successful request ($1.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/companieshouse-company-search/
 - Documentation: https://dataguru.cc/documentation/companieshouse-company-search/
 
